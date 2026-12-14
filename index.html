@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Իմ սիրելի Ռոյիս հիշատակին</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #eef2f5;
+            color: #2c3e50;
+            text-align: center;
+            padding-bottom: 60px;
+        }
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4ca1af);
+            color: white;
+            padding: 40px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+        header p {
+            margin-top: 10px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+        main {
+            padding: 30px 20px;
+            max-width: 850px;
+            margin: auto;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+        .card p {
+            line-height: 1.6;
+            font-size: 1.05em;
+        }
+        .photo-frame {
+            width: 250px;
+            height: 250px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid #4ca1af;
+            background-color: #ddd;
+        }
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+        
+        .gallery {
+            column-count: 3;
+            column-gap: 15px;
+            margin-top: 20px;
+        }
+        .gallery-item {
+            break-inside: avoid;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        @media (max-width: 600px) {
+            .gallery {
+                column-count: 2;
+            }
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Իմ սիրելի Ռոյիս հիշատակին</h1>
+        <p>Միշտ իմ սրտում և հուշերում &bull; Հավերժ իմ հրաշք</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <div class="photo-frame">
+                <img src="./img/11.jpg" alt="Իմ Ռոյս">
+            </div>
+            <h2>Իմ սիրելի Ռոյիս մասին</h2>
+            
+            <p>Ինձ նվիրել էին 6 ամսական հասկի՝ Ռոյ անունով։ Ես նրան պահել եմ մոտ 7 տարի։ Նա շատ խելացի ու շատ հավատարիմ էր։ Ես նրան կյանքիցս շատ էի սիրում և նրան որպես երեխա էի վերաբերվում։ Ցավալի է, բայց իմ հրաշքն արդեն չկա այս աշխարհում․ նա մահացավ սեպտեմբերի 27-ին։ Ես նրան շատ-շատ եմ կարոտում և նրա պակասը շատ եմ զգում։</p>
+        </div>
+
+        <div class="card">
+            <h2>Լուսանկարներ և հուշեր</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="./img/1.jpeg" alt="Հուշ 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/2.jpeg" alt="Հուշ 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/3.jpeg" alt="Հուշ 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/4.jpeg" alt="Հուշ 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/5.jpeg" alt="Հուշ 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/6.jpg" alt="Հուշ 6">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/7.jpg" alt="Հուշ 7">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/8.jpg" alt="Հուշ 8">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/9.jpeg" alt="Հուշ 9">
+                </div>
+                <div class="gallery-item">
+                    <img src="./img/10.jpeg" alt="Հուշ 10">
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Սիրով ու կարոտով՝ քո ընկերոջից &bull; 2026</p>
+    </footer>
+
+</body>
+</html>
